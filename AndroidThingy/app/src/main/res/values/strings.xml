@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AndroidThingy</string>
+    <string name="accessibility_service_description" />
+</resources>
